@@ -303,11 +303,10 @@ const vraj = {
 <div align="center">
 
   <a href="https://github.com/gandhivr">
-    <img src="https://github-readme-stats.vercel.app/api?username=gandhivr&show_icons=true&theme=dark" alt="Vraj's GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api?username=gandhivr&show_icons=true&theme=tokyonight" alt="" width="48%" />
   </a>
-  &nbsp;&nbsp;
   <a href="https://github.com/gandhivr">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gandhivr&layout=compact&theme=dark" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gandhivr&layout=compact&theme=tokyonight" alt="" width="48%" />
   </a>
 
   <br /><br />
@@ -326,8 +325,9 @@ const vraj = {
 
   <br /><br />
 
-  <!-- Snake Contribution Grid Animation -->
-  <img src="https://raw.githubusercontent.com/gandhivr/gandhivr/output/github-contribution-grid-snake.svg" alt="Snake Contribution Animation" width="100%" />
+  <!-- Snake Contribution Grid Animation (Generated automatically by GitHub Action workflow) -->
+  <!-- Note: Run your .github/workflows/snake.yml workflow to generate this file in your repo -->
+  <img src="https://raw.githubusercontent.com/gandhivr/gandhivr/output/github-contribution-grid-snake.svg" alt="" width="100%" />
 
 </div>
 
